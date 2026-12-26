@@ -1,4 +1,14 @@
 # Paus-README.md  buatkan video bergaya seperti national geografi,semua bahan sudah disediakan..jadikan visual video gambar atau video ambil dari story board,cuma masih berantakan ada yang di luar chapter ada yang di dalam chapter visual video nya,jadi paskan aja sama kamu atau cariin aja footage nya sesuai dengan narasi dan audio , intinya jangan terlihat amatir harus terlihat profesional.kalau ada kekurangan footage ambil aja crop aja bagian yang ada tulisan nya.. sesuai kan frame dengan narasi audio dan teks,,jika bingung mengepaskan nya ,saya udah tulis di storyboard kata katanya biar sesuai dengan frame.tambahkan motion graffic biar profesional..
+Waktu Editing
+00:00 Suara angin Antartika, musik misterius
+00:15 Cinematic bass masuk
+01:00 Musik mulai emosional
+01:35 Angin lebih kuat, ambience badai
+02:12 Musik lembut saat telur menetas
+03:00 Suara bawah laut dan ambience air
+03:24 Musik emosional saat induk kembali
+04:36 Musik mulai membesar
+04:48 Musik penutup sinematik
 narasi : 
 Imagine living in a place where temperatures can drop below minus 50 degrees Celsius.
 
